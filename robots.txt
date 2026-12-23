@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://USERNAME.github.io/clinical-sas-r/sitemap.xml
+Sitemap: https://clinicaljobsupport.github.io/clinical-sas-r/sitemap.xml
