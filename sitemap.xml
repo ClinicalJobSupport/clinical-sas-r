@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace USERNAME with the GitHub Pages account name before publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://USERNAME.github.io/clinical-sas-r/index.html</loc></url>
+  <url><loc>https://USERNAME.github.io/clinical-sas-r/training.html</loc></url>
+  <url><loc>https://USERNAME.github.io/clinical-sas-r/work-support.html</loc></url>
+  <url><loc>https://USERNAME.github.io/clinical-sas-r/interview-prep.html</loc></url>
+</urlset>
